@@ -1,0 +1,2791 @@
+{
+  "startedAt": "2026-12-11T08:10:05.102Z",
+  "finishedAt": "2026-12-11T08:13:02.155Z",
+  "summary": {
+    "tokens": 25,
+    "attempted": 75,
+    "paired": 75,
+    "coverage": 1,
+    "medianAbsPp": 0.9392913382980737,
+    "within2": 0.8666666666666667,
+    "medianTokenPp": 0.8031757226666372,
+    "pairedTokens": 25
+  },
+  "rows": [
+    {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "symbol": "JUP",
+      "group": "major",
+      "marketCap": 624163411.845045,
+      "amount": 50,
+      "modelBack": 49.70508177141661,
+      "modelCost": 0.5898364571667827,
+      "jupiterBack": 49.9465,
+      "jupiterCost": 0.10699999999999932,
+      "gapPp": 0.48283645716678336,
+      "verdict": "Easy to exit",
+      "buyRaw": "265583790",
+      "sellInputRaw": "265583790",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:13.235Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:11.784Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:11.514Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=265583790&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:12.533Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "symbol": "JUP",
+      "group": "major",
+      "marketCap": 624163411.845045,
+      "amount": 200,
+      "modelBack": 198.76121878209065,
+      "modelCost": 0.6193906089546743,
+      "jupiterBack": 199.7492,
+      "jupiterCost": 0.12539999999999907,
+      "gapPp": 0.4939906089546753,
+      "verdict": "Easy to exit",
+      "buyRaw": "1062308131",
+      "sellInputRaw": "1062308131",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:13.235Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:11.784Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:13.636Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1062308131&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:14.739Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "symbol": "JUP",
+      "group": "major",
+      "marketCap": 624163411.845045,
+      "amount": 1000,
+      "modelBack": 992.7061126973268,
+      "modelCost": 0.729388730267317,
+      "jupiterBack": 997.8047,
+      "jupiterCost": 0.21952999999999748,
+      "gapPp": 0.5098587302673195,
+      "verdict": "Easy to exit",
+      "buyRaw": "5308887956",
+      "sellInputRaw": "5308887956",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:13.235Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:11.784Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:15.841Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=5308887956&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:16.941Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": "Bonk",
+      "group": "major",
+      "marketCap": 160984254.009692,
+      "amount": 50,
+      "modelBack": 49.6922132067798,
+      "modelCost": 0.615573586440405,
+      "jupiterBack": 49.9734,
+      "jupiterCost": 0.05320000000000391,
+      "gapPp": 0.5623735864404011,
+      "verdict": "Easy to exit",
+      "buyRaw": "2726630000000",
+      "sellInputRaw": "2726630000000",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:18.402Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:17.266Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:18.040Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=2726630000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:19.144Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": "Bonk",
+      "group": "major",
+      "marketCap": 160984254.009692,
+      "amount": 200,
+      "modelBack": 198.58692606111507,
+      "modelCost": 0.7065369694424675,
+      "jupiterBack": 199.8464,
+      "jupiterCost": 0.07680000000000575,
+      "gapPp": 0.6297369694424617,
+      "verdict": "Easy to exit",
+      "buyRaw": "10905170000000",
+      "sellInputRaw": "10905170000000",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:18.402Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:17.266Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:20.246Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=10905170000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:21.344Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": "Bonk",
+      "group": "major",
+      "marketCap": 160984254.009692,
+      "amount": 1000,
+      "modelBack": 988.3197866170193,
+      "modelCost": 1.1680213382980695,
+      "jupiterBack": 997.7127,
+      "jupiterCost": 0.22872999999999594,
+      "gapPp": 0.9392913382980737,
+      "verdict": "Easy to exit",
+      "buyRaw": "54480410000000",
+      "sellInputRaw": "54480410000000",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:18.402Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:17.266Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:22.436Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=54480410000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:23.551Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "symbol": "$WIF",
+      "group": "major",
+      "marketCap": 113564985.383608,
+      "amount": 50,
+      "modelBack": 49.747249547805296,
+      "modelCost": 0.5055009043894074,
+      "jupiterBack": 49.91136,
+      "jupiterCost": 0.1772799999999961,
+      "gapPp": 0.3282209043894113,
+      "verdict": "Easy to exit",
+      "buyRaw": "440609819",
+      "sellInputRaw": "440609819",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:25.411Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:23.997Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:24.643Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=440609819&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:25.743Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "symbol": "$WIF",
+      "group": "major",
+      "marketCap": 113564985.383608,
+      "amount": 200,
+      "modelBack": 198.95225181482354,
+      "modelCost": 0.5238740925882297,
+      "jupiterBack": 199.290859,
+      "jupiterCost": 0.3545704999999941,
+      "gapPp": 0.16930359258823557,
+      "verdict": "Easy to exit",
+      "buyRaw": "1759536559",
+      "sellInputRaw": "1759536559",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:25.411Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:23.997Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:26.851Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1759536559&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:27.953Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "symbol": "$WIF",
+      "group": "major",
+      "marketCap": 113564985.383608,
+      "amount": 1000,
+      "modelBack": 993.798941681944,
+      "modelCost": 0.6201058318055971,
+      "jupiterBack": 993.6297,
+      "jupiterCost": 0.6370300000000043,
+      "gapPp": -0.01692416819440723,
+      "verdict": "Easy to exit",
+      "buyRaw": "8775146350",
+      "sellInputRaw": "8775146350",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:25.411Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:23.997Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:29.051Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=8775146350&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:30.157Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "group": "trending, market cap under $5M",
+      "marketCap": 1147355.81815709,
+      "amount": 50,
+      "modelBack": 49.67603225778528,
+      "modelCost": 0.6479354844294392,
+      "jupiterBack": 49.166367,
+      "jupiterCost": 1.667265999999998,
+      "gapPp": -1.0193305155705588,
+      "verdict": "Easy to exit",
+      "buyRaw": "43989310041",
+      "sellInputRaw": "43989310041",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:31.373Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:30.683Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:31.254Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=43989310041&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:32.352Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "group": "trending, market cap under $5M",
+      "marketCap": 1147355.81815709,
+      "amount": 200,
+      "modelBack": 198.11110964177928,
+      "modelCost": 0.9444451791103603,
+      "jupiterBack": 195.146138,
+      "jupiterCost": 2.426930999999996,
+      "gapPp": -1.4824858208896359,
+      "verdict": "Easy to exit",
+      "buyRaw": "174908781773",
+      "sellInputRaw": "174908781773",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:31.373Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:30.683Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:33.454Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=174908781773&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:34.559Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "group": "trending, market cap under $5M",
+      "marketCap": 1147355.81815709,
+      "amount": 1000,
+      "modelBack": 975.2632989926809,
+      "modelCost": 2.4736701007319084,
+      "jupiterBack": 952.8994,
+      "jupiterCost": 4.710059999999999,
+      "gapPp": -2.23638989926809,
+      "verdict": "Costly to exit",
+      "buyRaw": "869869708773",
+      "sellInputRaw": "869869708773",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:31.373Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:30.683Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:35.653Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=869869708773&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:36.759Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "symbol": "FUNNY",
+      "group": "trending, market cap under $5M",
+      "marketCap": 420835.138115002,
+      "amount": 50,
+      "modelBack": 49.5151604297711,
+      "modelCost": 0.9696791404577993,
+      "jupiterBack": 48.829851,
+      "jupiterCost": 2.340298000000004,
+      "gapPp": -1.3706188595422049,
+      "verdict": "Easy to exit",
+      "buyRaw": "113451785421",
+      "sellInputRaw": "113451785421",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:37.748Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:37.145Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:37.851Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=113451785421&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:38.958Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "symbol": "FUNNY",
+      "group": "trending, market cap under $5M",
+      "marketCap": 420835.138115002,
+      "amount": 200,
+      "modelBack": 195.29190498142103,
+      "modelCost": 2.3540475092894866,
+      "jupiterBack": 192.392088,
+      "jupiterCost": 3.8039559999999994,
+      "gapPp": -1.4499084907105129,
+      "verdict": "Costly to exit",
+      "buyRaw": "450164538925",
+      "sellInputRaw": "450164538925",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:37.748Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:37.145Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:40.055Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=450164538925&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:41.154Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "symbol": "FUNNY",
+      "group": "trending, market cap under $5M",
+      "marketCap": 420835.138115002,
+      "amount": 1000,
+      "modelBack": 908.7099663412268,
+      "modelCost": 9.129003365877315,
+      "jupiterBack": 897.255613,
+      "jupiterCost": 10.274438699999996,
+      "gapPp": -1.1454353341226806,
+      "verdict": "Costly to exit",
+      "buyRaw": "2171897535102",
+      "sellInputRaw": "2171897535102",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:37.748Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:37.145Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:42.266Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=2171897535102&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:43.356Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "group": "trending, market cap under $5M",
+      "marketCap": 618188.450840211,
+      "amount": 50,
+      "modelBack": 49.69886520559841,
+      "modelCost": 0.6022695888031819,
+      "jupiterBack": 48.987166,
+      "jupiterCost": 2.025667999999996,
+      "gapPp": -1.423398411196814,
+      "verdict": "Easy to exit",
+      "buyRaw": "76834160548",
+      "sellInputRaw": "76834160548",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:44.533Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:43.771Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:44.454Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=76834160548&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:45.556Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "group": "trending, market cap under $5M",
+      "marketCap": 618188.450840211,
+      "amount": 200,
+      "modelBack": 198.4014450018148,
+      "modelCost": 0.7992774990925966,
+      "jupiterBack": 195.245401,
+      "jupiterCost": 2.3772995000000066,
+      "gapPp": -1.57802200090741,
+      "verdict": "Easy to exit",
+      "buyRaw": "306787363585",
+      "sellInputRaw": "306787363585",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:44.533Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:43.771Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:46.656Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=306787363585&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:47.759Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "group": "trending, market cap under $5M",
+      "marketCap": 618188.450840211,
+      "amount": 1000,
+      "modelBack": 981.9935333938312,
+      "modelCost": 1.800646660616883,
+      "jupiterBack": 957.546959,
+      "jupiterCost": 4.2453040999999985,
+      "gapPp": -2.4446574393831155,
+      "verdict": "Costly to exit",
+      "buyRaw": "1518841014753",
+      "sellInputRaw": "1518841014753",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:44.533Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:43.771Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:48.867Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1518841014753&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:49.957Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "symbol": "Poppy",
+      "group": "trending, market cap under $5M",
+      "marketCap": 502745.416528907,
+      "amount": 50,
+      "modelBack": 49.606530190357375,
+      "modelCost": 0.7869396192852491,
+      "jupiterBack": 48.831484,
+      "jupiterCost": 2.3370319999999936,
+      "gapPp": -1.5500923807147444,
+      "verdict": "Easy to exit",
+      "buyRaw": "106132610811",
+      "sellInputRaw": "106132610811",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:51.074Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:50.376Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:51.074Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=106132610811&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:52.173Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "symbol": "Poppy",
+      "group": "trending, market cap under $5M",
+      "marketCap": 502745.416528907,
+      "amount": 200,
+      "modelBack": 196.84756351256772,
+      "modelCost": 1.5762182437161414,
+      "jupiterBack": 193.272146,
+      "jupiterCost": 3.363927000000004,
+      "gapPp": -1.7877087562838625,
+      "verdict": "Costly to exit",
+      "buyRaw": "422300448469",
+      "sellInputRaw": "422300448469",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:51.074Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:50.376Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:53.271Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=422300448469&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:54.362Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "symbol": "Poppy",
+      "group": "trending, market cap under $5M",
+      "marketCap": 502745.416528907,
+      "amount": 1000,
+      "modelBack": 944.235620801669,
+      "modelCost": 5.576437919833097,
+      "jupiterBack": 915.016833,
+      "jupiterCost": 8.498316699999998,
+      "gapPp": -2.9218787801669013,
+      "verdict": "Costly to exit",
+      "buyRaw": "2053284191143",
+      "sellInputRaw": "2053284191143",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:51.074Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:50.376Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:55.477Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=2053284191143&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:56.572Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "symbol": "LDR",
+      "group": "trending, market cap under $5M",
+      "marketCap": 115927.640245782,
+      "amount": 50,
+      "modelBack": 49.35294907929682,
+      "modelCost": 1.2941018414063592,
+      "jupiterBack": 48.46805,
+      "jupiterCost": 3.063900000000004,
+      "gapPp": -1.7697981585936446,
+      "verdict": "Costly to exit",
+      "buyRaw": "406545901047",
+      "sellInputRaw": "406545901047",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:57.528Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:56.962Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:57.673Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=406545901047&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:58.763Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "symbol": "LDR",
+      "group": "trending, market cap under $5M",
+      "marketCap": 115927.640245782,
+      "amount": 200,
+      "modelBack": 192.8237389728165,
+      "modelCost": 3.58813051359175,
+      "jupiterBack": 189.256753,
+      "jupiterCost": 5.371623499999998,
+      "gapPp": -1.7834929864082483,
+      "verdict": "Costly to exit",
+      "buyRaw": "1607113547962",
+      "sellInputRaw": "1607113547962",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:57.528Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:56.962Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:10:59.862Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1607113547962&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:00.964Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "symbol": "LDR",
+      "group": "trending, market cap under $5M",
+      "marketCap": 115927.640245782,
+      "amount": 1000,
+      "modelBack": 857.7981245741055,
+      "modelCost": 14.22018754258945,
+      "jupiterBack": 840.706023,
+      "jupiterCost": 15.929397700000004,
+      "gapPp": -1.7092101574105545,
+      "verdict": "Hard to exit",
+      "buyRaw": "7553300984878",
+      "sellInputRaw": "7553300984878",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:10:57.528Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:10:56.962Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:02.065Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=7553300984878&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:03.176Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "symbol": "mihao",
+      "group": "trending, market cap under $5M",
+      "marketCap": 2551699.44892411,
+      "amount": 50,
+      "modelBack": 49.70884406717254,
+      "modelCost": 0.5823118656549156,
+      "jupiterBack": 49.671874,
+      "jupiterCost": 0.656251999999995,
+      "gapPp": -0.0739401343450794,
+      "verdict": "Easy to exit",
+      "buyRaw": "18361967933",
+      "sellInputRaw": "18361967933",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:04.694Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:03.494Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:04.276Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=18361967933&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:05.371Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "symbol": "mihao",
+      "group": "trending, market cap under $5M",
+      "marketCap": 2551699.44892411,
+      "amount": 200,
+      "modelBack": 198.53435922530508,
+      "modelCost": 0.7328203873474592,
+      "jupiterBack": 197.814784,
+      "jupiterCost": 1.0926079999999985,
+      "gapPp": -0.3597876126525392,
+      "verdict": "Easy to exit",
+      "buyRaw": "73123908603",
+      "sellInputRaw": "73123908603",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:04.694Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:03.494Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:06.470Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=73123908603&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:07.572Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "symbol": "mihao",
+      "group": "trending, market cap under $5M",
+      "marketCap": 2551699.44892411,
+      "amount": 1000,
+      "modelBack": 985.2140866672661,
+      "modelCost": 1.4785913332733913,
+      "jupiterBack": 974.250127,
+      "jupiterCost": 2.574987299999998,
+      "gapPp": -1.0963959667266066,
+      "verdict": "Easy to exit",
+      "buyRaw": "362682801147",
+      "sellInputRaw": "362682801147",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:04.694Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:03.494Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:08.667Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=362682801147&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:09.789Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+      "symbol": "bob",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 50,
+      "modelBack": 49.433706772322004,
+      "modelCost": 1.132586455355991,
+      "jupiterBack": 48.591636,
+      "jupiterCost": 2.8167279999999977,
+      "gapPp": -1.6841415446440067,
+      "verdict": "Easy to exit",
+      "buyRaw": "299424251313",
+      "sellInputRaw": "299424251313",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:10.946Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:10.141Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:10.873Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=299424251313&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:11.974Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+      "symbol": "bob",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 200,
+      "modelBack": 194.06477226197026,
+      "modelCost": 2.967613869014869,
+      "jupiterBack": 190.606044,
+      "jupiterCost": 4.696978000000001,
+      "gapPp": -1.7293641309851324,
+      "verdict": "Costly to exit",
+      "buyRaw": "1186886333363",
+      "sellInputRaw": "1186886333363",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:10.946Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:10.141Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:13.072Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1186886333363&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:14.172Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+      "symbol": "bob",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 1000,
+      "modelBack": 882.9308615121602,
+      "modelCost": 11.706913848783985,
+      "jupiterBack": 864.073138,
+      "jupiterCost": 13.592686200000005,
+      "gapPp": -1.8857723512160192,
+      "verdict": "Costly to exit",
+      "buyRaw": "5640013896207",
+      "sellInputRaw": "5640013896207",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:10.946Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:10.141Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:15.294Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=5640013896207&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:16.373Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "symbol": "QEPE",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 50,
+      "modelBack": 49.60456304514052,
+      "modelCost": 0.7908739097189539,
+      "jupiterBack": 49.250242,
+      "jupiterCost": 1.4995159999999998,
+      "gapPp": -0.708642090281046,
+      "verdict": "Easy to exit",
+      "buyRaw": "151534657856",
+      "sellInputRaw": "151534657856",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:26.361Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:16.679Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:17.474Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=151534657856&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:18.577Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "symbol": "QEPE",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 200,
+      "modelBack": 196.77256444533327,
+      "modelCost": 1.6137177773333633,
+      "jupiterBack": 195.166213,
+      "jupiterCost": 2.4168935000000005,
+      "gapPp": -0.8031757226666372,
+      "verdict": "Easy to exit",
+      "buyRaw": "603161314257",
+      "sellInputRaw": "603161314257",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:26.361Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:16.679Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:26.485Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=603161314257&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:27.505Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "symbol": "QEPE",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 1000,
+      "modelBack": 942.2257290397015,
+      "modelCost": 5.777427096029851,
+      "jupiterBack": 927.69176,
+      "jupiterCost": 7.230823999999995,
+      "gapPp": -1.4533969039701438,
+      "verdict": "Costly to exit",
+      "buyRaw": "2939383061224",
+      "sellInputRaw": "2939383061224",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:26.361Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:16.679Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:28.598Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=2939383061224&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:29.698Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+      "symbol": "ETCHY",
+      "group": "trending",
+      "marketCap": 5329466.77327938,
+      "amount": 50,
+      "modelBack": 49.68390600114218,
+      "modelCost": 0.632187997715647,
+      "jupiterBack": 48.994239,
+      "jupiterCost": 2.0115219999999994,
+      "gapPp": -1.3793340022843523,
+      "verdict": "Easy to exit",
+      "buyRaw": "8158007593",
+      "sellInputRaw": "8158007593",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:30.867Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:30.027Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:30.811Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=8158007593&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:31.905Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+      "symbol": "ETCHY",
+      "group": "trending",
+      "marketCap": 5329466.77327938,
+      "amount": 200,
+      "modelBack": 198.52003658354315,
+      "modelCost": 0.7399817082284272,
+      "jupiterBack": 195.836941,
+      "jupiterCost": 2.081529500000002,
+      "gapPp": -1.3415477917715748,
+      "verdict": "Easy to exit",
+      "buyRaw": "32631675535",
+      "sellInputRaw": "32631675535",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:30.867Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:30.027Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:32.999Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=32631675535&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:34.101Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+      "symbol": "ETCHY",
+      "group": "trending",
+      "marketCap": 5329466.77327938,
+      "amount": 1000,
+      "modelBack": 986.930520366628,
+      "modelCost": 1.3069479633371999,
+      "jupiterBack": 972.243364,
+      "jupiterCost": 2.7756635999999957,
+      "gapPp": -1.4687156366627958,
+      "verdict": "Easy to exit",
+      "buyRaw": "163135189951",
+      "sellInputRaw": "163135189951",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:30.867Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:30.027Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:35.196Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=163135189951&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:36.303Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "symbol": "MOONCAT",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 50,
+      "modelBack": 49.65685578765803,
+      "modelCost": 0.6862884246839371,
+      "jupiterBack": 48.631351,
+      "jupiterCost": 2.7372979999999956,
+      "gapPp": -2.0510095753160584,
+      "verdict": "Easy to exit",
+      "buyRaw": "83273710532",
+      "sellInputRaw": "83273710532",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:37.277Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:36.787Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:37.397Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=83273710532&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:38.499Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "symbol": "MOONCAT",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 200,
+      "modelBack": 197.7240588320266,
+      "modelCost": 1.1379705839867,
+      "jupiterBack": 193.014356,
+      "jupiterCost": 3.492822000000004,
+      "gapPp": -2.354851416013304,
+      "verdict": "Costly to exit",
+      "buyRaw": "331766197829",
+      "sellInputRaw": "331766197829",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:37.277Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:36.787Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:39.602Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=331766197829&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:40.712Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "symbol": "MOONCAT",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 1000,
+      "modelBack": 965.350360183455,
+      "modelCost": 3.4649639816545004,
+      "jupiterBack": 927.384059,
+      "jupiterCost": 7.261594100000002,
+      "gapPp": -3.7966301183455013,
+      "verdict": "Costly to exit",
+      "buyRaw": "1625747005022",
+      "sellInputRaw": "1625747005022",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:37.277Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:36.787Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:41.803Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1625747005022&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:42.921Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "symbol": "BITPE",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 50,
+      "modelBack": 49.629483829458316,
+      "modelCost": 0.7410323410833684,
+      "jupiterBack": 49.084208,
+      "jupiterCost": 1.8315840000000065,
+      "gapPp": -1.0905516589166382,
+      "verdict": "Easy to exit",
+      "buyRaw": "34554834616",
+      "sellInputRaw": "34554834616",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:43.850Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:43.231Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:44.005Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=34554834616&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:45.109Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "symbol": "BITPE",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 200,
+      "modelBack": 197.08243618173148,
+      "modelCost": 1.4587819091342595,
+      "jupiterBack": 194.965233,
+      "jupiterCost": 2.517383499999994,
+      "gapPp": -1.0586015908657345,
+      "verdict": "Easy to exit",
+      "buyRaw": "137735387420",
+      "sellInputRaw": "137735387420",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:43.850Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:43.231Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:46.214Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=137735387420&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:47.305Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "symbol": "BITPE",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 1000,
+      "modelBack": 948.8205265787303,
+      "modelCost": 5.117947342126968,
+      "jupiterBack": 938.888735,
+      "jupiterCost": 6.1111265,
+      "gapPp": -0.9931791578730325,
+      "verdict": "Costly to exit",
+      "buyRaw": "675774603779",
+      "sellInputRaw": "675774603779",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:43.850Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:43.231Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:48.409Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=675774603779&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:49.512Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "group": "trending",
+      "marketCap": 10601446.4470099,
+      "amount": 50,
+      "modelBack": 49.729910677427256,
+      "modelCost": 0.5401786451454882,
+      "jupiterBack": 49.758879,
+      "jupiterCost": 0.4822419999999994,
+      "gapPp": 0.057936645145488797,
+      "verdict": "Easy to exit",
+      "buyRaw": "4429404154",
+      "sellInputRaw": "4429404154",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:50.547Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:49.836Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:50.607Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=4429404154&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:51.709Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "group": "trending",
+      "marketCap": 10601446.4470099,
+      "amount": 200,
+      "modelBack": 198.74239054168137,
+      "modelCost": 0.6288047291593131,
+      "jupiterBack": 199.076957,
+      "jupiterCost": 0.46152150000000347,
+      "gapPp": 0.1672832291593096,
+      "verdict": "Easy to exit",
+      "buyRaw": "17717616619",
+      "sellInputRaw": "17717616619",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:50.547Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:49.836Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:52.810Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=17717616619&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:53.927Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "group": "trending",
+      "marketCap": 10601446.4470099,
+      "amount": 1000,
+      "modelBack": 989.9470643563502,
+      "modelCost": 1.005293564364979,
+      "jupiterBack": 985.784669,
+      "jupiterCost": 1.421533099999999,
+      "gapPp": -0.41623953563502014,
+      "verdict": "Easy to exit",
+      "buyRaw": "88071632220",
+      "sellInputRaw": "88071632220",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:50.547Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:49.836Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:55.011Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=88071632220&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:56.110Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+      "symbol": "PINO",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 50,
+      "modelBack": 49.656047441116094,
+      "modelCost": 0.6879051177678122,
+      "jupiterBack": 49.0357,
+      "jupiterCost": 1.928600000000003,
+      "gapPp": -1.2406948822321908,
+      "verdict": "Easy to exit",
+      "buyRaw": "36034141167",
+      "sellInputRaw": "36034141167",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:57.147Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:56.567Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:57.210Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=36034141167&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:58.322Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+      "symbol": "PINO",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 200,
+      "modelBack": 197.64896101772064,
+      "modelCost": 1.1755194911396813,
+      "jupiterBack": 194.827771,
+      "jupiterCost": 2.5861144999999937,
+      "gapPp": -1.4105950088603123,
+      "verdict": "Easy to exit",
+      "buyRaw": "143629560311",
+      "sellInputRaw": "143629560311",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:57.147Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:56.567Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:11:59.413Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=143629560311&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:00.516Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+      "symbol": "PINO",
+      "group": "trending",
+      "marketCap": null,
+      "amount": 1000,
+      "modelBack": 963.1384220473248,
+      "modelCost": 3.686157795267525,
+      "jupiterBack": 940.084757,
+      "jupiterCost": 5.991524300000003,
+      "gapPp": -2.305366504732478,
+      "verdict": "Costly to exit",
+      "buyRaw": "705238527115",
+      "sellInputRaw": "705238527115",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:11:57.147Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:11:56.567Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:01.622Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=705238527115&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:02.712Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "group": "trending",
+      "marketCap": 38081824.6357701,
+      "amount": 50,
+      "modelBack": 49.74367710907309,
+      "modelCost": 0.5126457818538199,
+      "jupiterBack": 49.838128,
+      "jupiterCost": 0.3237440000000049,
+      "gapPp": 0.188901781853815,
+      "verdict": "Easy to exit",
+      "buyRaw": "987550035635",
+      "sellInputRaw": "987550035635",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:04.693Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:03.154Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:03.813Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=987550035635&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:04.928Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "group": "trending",
+      "marketCap": 38081824.6357701,
+      "amount": 200,
+      "modelBack": 198.89531460855656,
+      "modelCost": 0.5523426957217197,
+      "jupiterBack": 199.127397,
+      "jupiterCost": 0.436301499999999,
+      "gapPp": 0.11604119572172067,
+      "verdict": "Easy to exit",
+      "buyRaw": "3946529560047",
+      "sellInputRaw": "3946529560047",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:04.693Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:03.154Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:06.025Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=3946529560047&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:07.119Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "group": "trending",
+      "marketCap": 38081824.6357701,
+      "amount": 1000,
+      "modelBack": 993.2157444052212,
+      "modelCost": 0.6784255594778756,
+      "jupiterBack": 995.309178,
+      "jupiterCost": 0.46908220000000256,
+      "gapPp": 0.20934335947787308,
+      "verdict": "Easy to exit",
+      "buyRaw": "19734518904053",
+      "sellInputRaw": "19734518904053",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:04.693Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:03.154Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:08.215Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=19734518904053&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:09.327Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "symbol": "CASH",
+      "group": "trending",
+      "marketCap": 137338863.926161,
+      "amount": 50,
+      "modelBack": 49.69817112047616,
+      "modelCost": 0.6036577590476782,
+      "jupiterBack": 49.992699,
+      "jupiterCost": 0.014601999999996451,
+      "gapPp": 0.5890557590476817,
+      "verdict": "Easy to exit",
+      "buyRaw": "49989299",
+      "sellInputRaw": "49989299",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:10.352Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:09.680Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:10.414Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=49989299&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:11.515Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "symbol": "CASH",
+      "group": "trending",
+      "marketCap": 137338863.926161,
+      "amount": 200,
+      "modelBack": 198.74698977544992,
+      "modelCost": 0.6265051122750407,
+      "jupiterBack": 199.968874,
+      "jupiterCost": 0.015563000000000216,
+      "gapPp": 0.6109421122750405,
+      "verdict": "Easy to exit",
+      "buyRaw": "199957191",
+      "sellInputRaw": "199957191",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:10.352Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:09.680Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:12.616Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=199957191&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:13.717Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "symbol": "CASH",
+      "group": "trending",
+      "marketCap": 137338863.926161,
+      "amount": 1000,
+      "modelBack": 992.5936104415498,
+      "modelCost": 0.74063895584502,
+      "jupiterBack": 999.799587,
+      "jupiterCost": 0.020041300000002593,
+      "gapPp": 0.7205976558450174,
+      "verdict": "Easy to exit",
+      "buyRaw": "999785791",
+      "sellInputRaw": "999785791",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:10.352Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:09.680Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:14.834Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=999785791&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:15.925Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "symbol": "WETH",
+      "group": "trending",
+      "marketCap": 0,
+      "amount": 50,
+      "modelBack": 49.71154658585317,
+      "modelCost": 0.5769068282936587,
+      "jupiterBack": 49.981044,
+      "jupiterCost": 0.03791200000000572,
+      "gapPp": 0.538994828293653,
+      "verdict": "Easy to exit",
+      "buyRaw": "3483534",
+      "sellInputRaw": "3483534",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:17.003Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:16.348Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:17.018Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=3483534&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:18.120Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "symbol": "WETH",
+      "group": "trending",
+      "marketCap": 0,
+      "amount": 200,
+      "modelBack": 198.78568551844972,
+      "modelCost": 0.6071572407751376,
+      "jupiterBack": 199.873966,
+      "jupiterCost": 0.0630170000000021,
+      "gapPp": 0.5441402407751355,
+      "verdict": "Easy to exit",
+      "buyRaw": "13933920",
+      "sellInputRaw": "13933920",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:17.003Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:16.348Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:19.220Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=13933920&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:20.337Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "symbol": "WETH",
+      "group": "trending",
+      "marketCap": 0,
+      "amount": 1000,
+      "modelBack": 993.169092997987,
+      "modelCost": 0.6830907002012964,
+      "jupiterBack": 999.667652,
+      "jupiterCost": 0.03323480000000245,
+      "gapPp": 0.6498559002012939,
+      "verdict": "Easy to exit",
+      "buyRaw": "69690720",
+      "sellInputRaw": "69690720",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:17.003Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:16.348Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:21.421Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=69690720&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:22.517Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "group": "trending",
+      "marketCap": 74732359.8472025,
+      "amount": 50,
+      "modelBack": 49.74579325942069,
+      "modelCost": 0.5084134811586267,
+      "jupiterBack": 49.9186,
+      "jupiterCost": 0.16280000000000427,
+      "gapPp": 0.34561348115862245,
+      "verdict": "Easy to exit",
+      "buyRaw": "669740000",
+      "sellInputRaw": "669740000",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:23.552Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:22.938Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:23.636Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=669740000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:24.729Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "group": "trending",
+      "marketCap": 74732359.8472025,
+      "amount": 200,
+      "modelBack": 198.92896185035823,
+      "modelCost": 0.5355190748208827,
+      "jupiterBack": 199.141822,
+      "jupiterCost": 0.4290890000000047,
+      "gapPp": 0.10643007482087796,
+      "verdict": "Easy to exit",
+      "buyRaw": "2673004780",
+      "sellInputRaw": "2673004780",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:23.552Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:22.938Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:25.825Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=2673004780&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:26.934Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "group": "trending",
+      "marketCap": 74732359.8472025,
+      "amount": 1000,
+      "modelBack": 993.4380140660564,
+      "modelCost": 0.656198593394356,
+      "jupiterBack": 993.8866,
+      "jupiterCost": 0.6113399999999956,
+      "gapPp": 0.04485859339436049,
+      "verdict": "Easy to exit",
+      "buyRaw": "13345640638",
+      "sellInputRaw": "13345640638",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:23.552Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:22.938Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:28.027Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=13345640638&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:29.130Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "symbol": "CATE",
+      "group": "trending",
+      "marketCap": 17507812.2958689,
+      "amount": 50,
+      "modelBack": 49.74241716045531,
+      "modelCost": 0.5151656790893782,
+      "jupiterBack": 49.7004,
+      "jupiterCost": 0.5991999999999962,
+      "gapPp": -0.08403432091061802,
+      "verdict": "Easy to exit",
+      "buyRaw": "2741283929",
+      "sellInputRaw": "2741283929",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:30.621Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:29.443Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:30.232Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=2741283929&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:31.339Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "symbol": "CATE",
+      "group": "trending",
+      "marketCap": 17507812.2958689,
+      "amount": 200,
+      "modelBack": 198.8759667776933,
+      "modelCost": 0.5620166111533536,
+      "jupiterBack": 198.6739,
+      "jupiterCost": 0.6630499999999984,
+      "gapPp": -0.10103338884664481,
+      "verdict": "Easy to exit",
+      "buyRaw": "10962186884",
+      "sellInputRaw": "10962186884",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:30.621Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:29.443Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:32.429Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=10962186884&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:33.528Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "symbol": "CATE",
+      "group": "trending",
+      "marketCap": 17507812.2958689,
+      "amount": 1000,
+      "modelBack": 992.2501254941901,
+      "modelCost": 0.7749874505809885,
+      "jupiterBack": 990.5333,
+      "jupiterCost": 0.9466699999999946,
+      "gapPp": -0.17168254941900607,
+      "verdict": "Easy to exit",
+      "buyRaw": "54728851720",
+      "sellInputRaw": "54728851720",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:30.621Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:29.443Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:34.646Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=54728851720&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:35.736Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "symbol": "TripleT",
+      "group": "trending",
+      "marketCap": 2120842.44492879,
+      "amount": 50,
+      "modelBack": 49.71342034155547,
+      "modelCost": 0.5731593168890612,
+      "jupiterBack": 49.2633,
+      "jupiterCost": 1.473399999999998,
+      "gapPp": -0.9002406831109369,
+      "verdict": "Easy to exit",
+      "buyRaw": "23389957824",
+      "sellInputRaw": "23389957824",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:36.726Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:36.338Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:36.831Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=23389957824&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:37.950Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "symbol": "TripleT",
+      "group": "trending",
+      "marketCap": 2120842.44492879,
+      "amount": 200,
+      "modelBack": 198.5007342908933,
+      "modelCost": 0.7496328545533544,
+      "jupiterBack": 196.583,
+      "jupiterCost": 1.7085000000000008,
+      "gapPp": -0.9588671454466464,
+      "verdict": "Easy to exit",
+      "buyRaw": "93444220896",
+      "sellInputRaw": "93444220896",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:36.726Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:36.338Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:39.041Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=93444220896&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:40.137Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "symbol": "TripleT",
+      "group": "trending",
+      "marketCap": 2120842.44492879,
+      "amount": 1000,
+      "modelBack": 983.502149033245,
+      "modelCost": 1.649785096675498,
+      "jupiterBack": 970.904908,
+      "jupiterCost": 2.9095092000000022,
+      "gapPp": -1.2597241033245041,
+      "verdict": "Easy to exit",
+      "buyRaw": "464273812480",
+      "sellInputRaw": "464273812480",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:36.726Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:36.338Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:41.241Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=464273812480&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:42.345Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "group": "trending",
+      "marketCap": 13035124.5321423,
+      "amount": 50,
+      "modelBack": 49.72928580062018,
+      "modelCost": 0.5414283987596349,
+      "jupiterBack": 48.6133,
+      "jupiterCost": 2.773399999999995,
+      "gapPp": -2.2319716012403603,
+      "verdict": "Easy to exit",
+      "buyRaw": "3750371684",
+      "sellInputRaw": "3750371684",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:43.602Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:42.663Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:43.450Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=3750371684&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:44.543Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "group": "trending",
+      "marketCap": 13035124.5321423,
+      "amount": 200,
+      "modelBack": 198.73090180817942,
+      "modelCost": 0.6345490959102875,
+      "jupiterBack": 194.203124,
+      "jupiterCost": 2.8984379999999987,
+      "gapPp": -2.263888904089711,
+      "verdict": "Easy to exit",
+      "buyRaw": "14996932049",
+      "sellInputRaw": "14996932049",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:43.602Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:42.663Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:45.637Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=14996932049&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:46.741Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "group": "trending",
+      "marketCap": 13035124.5321423,
+      "amount": 1000,
+      "modelBack": 989.5659076641755,
+      "modelCost": 1.0434092335824516,
+      "jupiterBack": 961.29183,
+      "jupiterCost": 3.8708169999999997,
+      "gapPp": -2.827407766417548,
+      "verdict": "Costly to exit",
+      "buyRaw": "74928921163",
+      "sellInputRaw": "74928921163",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:43.602Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:42.663Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:47.840Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=74928921163&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:48.945Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+      "symbol": "pippin",
+      "group": "trending",
+      "marketCap": 9715134.09082336,
+      "amount": 50,
+      "modelBack": 49.74586120761348,
+      "modelCost": 0.5082775847730403,
+      "jupiterBack": 49.7504,
+      "jupiterCost": 0.49920000000000186,
+      "gapPp": 0.009077584773038438,
+      "verdict": "Easy to exit",
+      "buyRaw": "5123884417",
+      "sellInputRaw": "5123884417",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:50.292Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:49.304Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:50.046Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=5123884417&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:51.153Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+      "symbol": "pippin",
+      "group": "trending",
+      "marketCap": 9715134.09082336,
+      "amount": 200,
+      "modelBack": 198.93004843359455,
+      "modelCost": 0.5349757832027251,
+      "jupiterBack": 198.9185,
+      "jupiterCost": 0.5407500000000027,
+      "gapPp": -0.0057742167972776315,
+      "verdict": "Easy to exit",
+      "buyRaw": "20489131451",
+      "sellInputRaw": "20489131451",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:50.292Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:49.304Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:52.259Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=20489131451&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:53.347Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+      "symbol": "pippin",
+      "group": "trending",
+      "marketCap": 9715134.09082336,
+      "amount": 1000,
+      "modelBack": 993.2407765972478,
+      "modelCost": 0.6759223402752241,
+      "jupiterBack": 993.286739,
+      "jupiterCost": 0.6713260999999988,
+      "gapPp": 0.004596240275225316,
+      "verdict": "Easy to exit",
+      "buyRaw": "102383628282",
+      "sellInputRaw": "102383628282",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:50.292Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:49.304Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:54.445Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=102383628282&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:55.547Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "group": "trending",
+      "marketCap": 74663797.3335445,
+      "amount": 50,
+      "modelBack": 49.741519225955045,
+      "modelCost": 0.5169615480899097,
+      "jupiterBack": 49.9816,
+      "jupiterCost": 0.0367999999999995,
+      "gapPp": 0.4801615480899102,
+      "verdict": "Easy to exit",
+      "buyRaw": "6970063",
+      "sellInputRaw": "6970063",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:56.740Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:55.854Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS&amount=50000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:56.647Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=6970063&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:57.751Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "group": "trending",
+      "marketCap": 74663797.3335445,
+      "amount": 200,
+      "modelBack": 198.87091466359462,
+      "modelCost": 0.5645426682026908,
+      "jupiterBack": 199.9723,
+      "jupiterCost": 0.013850000000005025,
+      "gapPp": 0.5506926682026858,
+      "verdict": "Easy to exit",
+      "buyRaw": "27881000",
+      "sellInputRaw": "27881000",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:56.740Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:55.854Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS&amount=200000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:58.849Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=27881000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:12:59.954Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "group": "trending",
+      "marketCap": 74663797.3335445,
+      "amount": 1000,
+      "modelBack": 993.7325197186724,
+      "modelCost": 0.6267480281327608,
+      "jupiterBack": 999.7276,
+      "jupiterCost": 0.02723999999999478,
+      "gapPp": 0.5995080281327659,
+      "verdict": "Easy to exit",
+      "buyRaw": "139419000",
+      "sellInputRaw": "139419000",
+      "sources": {
+        "pools": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS/pools?include=base_token,quote_token,dex&include_volume_breakdown=true",
+          "fetchedAt": "2026-12-11T08:12:56.740Z",
+          "status": "ok"
+        },
+        "market": {
+          "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?include=top_pools",
+          "fetchedAt": "2026-12-11T08:12:55.854Z",
+          "status": "ok"
+        },
+        "buy": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS&amount=1000000000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:13:01.057Z",
+          "status": "ok"
+        },
+        "sell": {
+          "endpoint": "https://lite-api.jup.ag/swap/v1/quote?inputMint=A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=139419000&slippageBps=50&swapMode=ExactIn",
+          "fetchedAt": "2026-12-11T08:13:02.154Z",
+          "status": "ok"
+        }
+      }
+    }
+  ]
+}

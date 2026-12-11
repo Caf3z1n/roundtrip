@@ -1,0 +1,340 @@
+{
+  "endpoint": "https://pro-api.coingecko.com/api/v3/onchain/search/pools?network=solana&query=BONK&include=base_token,quote_token",
+  "fetchedAt": "2026-12-11T08:22:40.461Z",
+  "body": {
+    "data": [
+      {
+        "id": "solana_5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000183241410298318233119512528426026902441262496",
+          "base_token_price_native_currency": "0.0000000322690061394577",
+          "quote_token_price_usd": "56.800844452439239013985756824",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000003226900614",
+          "quote_token_price_base_token": "30989488.6653242",
+          "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+          "name": "Bonk / SOL",
+          "pool_created_at": "2026-05-01T00:00:04Z",
+          "fdv_usd": "161241911.832421",
+          "market_cap_usd": "161241911.832421",
+          "price_change_percentage": {
+            "m5": "-0.369",
+            "m15": "0.141",
+            "m30": "-0.297",
+            "h1": "-0.483",
+            "h6": "-1.664",
+            "h24": "-4.202"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 1,
+              "sells": 8,
+              "buyers": 1,
+              "sellers": 7,
+              "unique_traders": 8
+            },
+            "m15": {
+              "buys": 30,
+              "sells": 28,
+              "buyers": 13,
+              "sellers": 16,
+              "unique_traders": 28
+            },
+            "m30": {
+              "buys": 42,
+              "sells": 52,
+              "buyers": 20,
+              "sellers": 31,
+              "unique_traders": 45
+            },
+            "h1": {
+              "buys": 230,
+              "sells": 82,
+              "buyers": 97,
+              "sellers": 43,
+              "unique_traders": 125
+            },
+            "h6": {
+              "buys": 725,
+              "sells": 750,
+              "buyers": 346,
+              "sellers": 352,
+              "unique_traders": 618
+            },
+            "h24": {
+              "buys": 3747,
+              "sells": 4169,
+              "buyers": 1235,
+              "sellers": 1513,
+              "unique_traders": 2432
+            }
+          },
+          "volume_usd": {
+            "m5": "227.4310705478",
+            "m15": "1790.1185105479",
+            "m30": "2620.6581822312",
+            "h1": "5920.542436583",
+            "h6": "21359.5377770743",
+            "h24": "168335.002837608"
+          },
+          "reserve_in_usd": "178176.8139"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "orca",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000184398399765998636105298459305342051105682783647750491893817989",
+          "base_token_price_native_currency": "0.0000000322645674340173",
+          "quote_token_price_usd": "1.0014622126383762674733788585618169498735283883633013275890728",
+          "quote_token_price_native_currency": "0.0176383555988968",
+          "base_token_price_quote_token": "0.000001829227631",
+          "quote_token_price_base_token": "546678.818334327",
+          "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+          "name": "Bonk / USDC",
+          "pool_created_at": "2026-05-01T01:08:20Z",
+          "fdv_usd": "162259996.110667",
+          "market_cap_usd": "162259996.110667",
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "-0.046",
+            "h6": "-0.826",
+            "h24": "-3.148"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "h1": {
+              "buys": 0,
+              "sells": 30,
+              "buyers": 0,
+              "sellers": 16,
+              "unique_traders": 16
+            },
+            "h6": {
+              "buys": 68,
+              "sells": 101,
+              "buyers": 42,
+              "sellers": 52,
+              "unique_traders": 83
+            },
+            "h24": {
+              "buys": 992,
+              "sells": 1235,
+              "buyers": 407,
+              "sellers": 485,
+              "unique_traders": 583
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "0.0",
+            "h1": "3061.7575707791",
+            "h6": "12280.3354275024",
+            "h24": "145783.158081022"
+          },
+          "reserve_in_usd": "186171.5739"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "type": "token"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "meteora",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000183682690871145",
+          "base_token_price_native_currency": "0.0000000322750522055074",
+          "quote_token_price_usd": "0.999392818838416",
+          "quote_token_price_native_currency": "0.0176166546595878",
+          "base_token_price_quote_token": "0.000001832076114",
+          "quote_token_price_base_token": "545828.850947039",
+          "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+          "name": "Bonk / USDC",
+          "pool_created_at": "2026-06-16T19:28:58Z",
+          "fdv_usd": "161080820.927791",
+          "market_cap_usd": "161080820.927791",
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "-0.387",
+            "h1": "-1.1",
+            "h6": "-1.627",
+            "h24": "-2.899"
+          },
+          "transactions": {
+            "m5": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m15": {
+              "buys": 0,
+              "sells": 0,
+              "buyers": 0,
+              "sellers": 0,
+              "unique_traders": 0
+            },
+            "m30": {
+              "buys": 4,
+              "sells": 11,
+              "buyers": 4,
+              "sellers": 11,
+              "unique_traders": 15
+            },
+            "h1": {
+              "buys": 13,
+              "sells": 54,
+              "buyers": 11,
+              "sellers": 50,
+              "unique_traders": 60
+            },
+            "h6": {
+              "buys": 132,
+              "sells": 293,
+              "buyers": 125,
+              "sellers": 261,
+              "unique_traders": 378
+            },
+            "h24": {
+              "buys": 639,
+              "sells": 598,
+              "buyers": 543,
+              "sellers": 534,
+              "unique_traders": 1039
+            }
+          },
+          "volume_usd": {
+            "m5": "0.0",
+            "m15": "0.0",
+            "m30": "267.1963033873",
+            "h1": "1412.1599618091",
+            "h6": "6539.4372715149",
+            "h24": "23099.9665203523"
+          },
+          "reserve_in_usd": "56518.3767"
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "type": "token"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "zerofi",
+              "type": "dex"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "type": "token",
+        "attributes": {
+          "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+          "name": "Bonk",
+          "symbol": "Bonk",
+          "decimals": 5,
+          "image_url": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+          "coingecko_coin_id": "bonk"
+        }
+      },
+      {
+        "id": "solana_So11111111111111111111111111111111111111112",
+        "type": "token",
+        "attributes": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL",
+          "decimals": 9,
+          "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+          "coingecko_coin_id": "wrapped-solana"
+        }
+      },
+      {
+        "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "type": "token",
+        "attributes": {
+          "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "name": "USD Coin",
+          "symbol": "USDC",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+          "coingecko_coin_id": "usd-coin"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+node_modules
+.next
+.env
+.env.*
+!.env.example
+.cache
+.agentes
+reference/
+scripts/tmp/
+docs/demo/
+docs/demo.mp4
+*.log
+tsconfig.tsbuildinfo
+.vercel
+tsconfig.tsbuildinfo
