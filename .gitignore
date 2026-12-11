@@ -13,3 +13,6 @@ docs/demo.mp4
 tsconfig.tsbuildinfo
 .vercel
 tsconfig.tsbuildinfo
+
+.vercel
+.env*

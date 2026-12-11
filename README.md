@@ -1,5 +1,7 @@
 # Round Trip
 
+**Live:** https://roundtrip-sooty.vercel.app · **Demo video (2:03):** https://youtu.be/X-9-E1kYRqI · **Blink:** paste `https://roundtrip-sooty.vercel.app/t/<mint>` in a Blink-aware wallet or client (Action endpoint `/api/actions/roundtrip/<mint>`, rules in `/actions.json`).
+
 Before buying a Solana token, check what an immediate sale would return. Enter a ticker or mint, pick a dollar amount, and read one number. The headline uses two live Jupiter quotes when available. “Show the numbers” opens the independent CoinGecko estimate, the costs of each leg, the gap between methods, and the source and fetch time behind each input.
 
 Round Trip is for someone deciding whether a token is easy to get out of at their intended purchase size. It requires no wallet connection on the web. All dollar amounts use USDC at $1.

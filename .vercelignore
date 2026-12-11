@@ -1,0 +1,10 @@
+.env
+.env.*
+.cache
+.agentes
+reference
+scripts/tmp
+docs/demo
+docs/*.mp4
+.next
+node_modules
